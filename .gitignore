@@ -1,0 +1,13 @@
+# Object files
+*.o
+
+# Executable files
+/year*/direct
+/year*/macro
+
+# Build directories
+build/
+
+# Core dumps
+core
+core.*

@@ -1,2 +1,47 @@
-# hrm-assembly
-Learning assembly language through Human Resource Machine.
+# HRM Assembly
+
+Human Resource Machineで学ぶアセンブリ言語
+
+## 概要
+
+プログラミングパズルゲーム「Human Resource Machine」の課題を題材に、
+IA-32（32ビットx86）のアセンブリ言語を学習するプロジェクトです。
+
+ゲーム内の命令を実際のCPUの命令で表現することで、
+命令セット、レジスタ、メモリ、機械語の理解を深めます。
+
+## 学習方針
+
+各ステージについて、以下の2種類の実装を行います。
+
+- direct.s：IA-32の命令による直接実装
+- macro.s：GNUアセンブラのマクロによるHRM命令の実装
+
+アセンブル、リンク、逆アセンブル、GDBによる動作検証を通して、
+両実装の違いを考察します。
+
+## 開発環境
+
+| 項目 | 内容 |
+|---|---|
+| ホストOS | Windows 11 |
+| 開発環境 | WSL2 Ubuntu 24.04.1 LTS |
+| 対象アーキテクチャ | IA-32 |
+| アセンブリ構文 | GAS AT&T構文 |
+| GNU binutils | 2.42 |
+| GDB | 15.1 |
+| エディタ | Neovim |
+| ターミナル | WezTerm |
+
+## 参照資料
+
+- Human Resource Machine
+- 独習アセンブラ 新版
+- [独習アセンブラ サポートリポジトリ](https://github.com/h-ohsaki/asm)
+
+## ライセンス
+
+本リポジトリは非公式の個人学習プロジェクトです。
+
+自作のソースコードはMIT Licenseで公開します。
+ゲームおよび書籍の著作権は、それぞれの権利者に帰属します。
